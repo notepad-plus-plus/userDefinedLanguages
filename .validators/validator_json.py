@@ -149,6 +149,12 @@ def check_for_orphans(udlfile):
                 post_error("Checking for orphaned files in directory '%s/': %s didn't come with %s in JSON" % (dir_name, id_str, dir_name))
                 #return     # chose not to return, so that it will show all errors for a new UDL/AC/FL in the same run
 
+    # there should no
+    #   added because of: https://github.com/notepad-plus-plus/userDefinedLanguages/pull/431#issuecomment-7427270404
+    for file_found in Path('./').glob('*.xml'):
+        post_error(f'Found XML file {file_found} in UDL Collection root directory.\nALL XML MUST BE IN CORRECT SUBDIRECTORIES.\nPlease read and follow CONTRIBUTING.md')
+
+
 def gen_md_table(udlfile):
     print("\nGenerate Markdown Table from %s" % udlfile["name"])
 
