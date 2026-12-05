@@ -333,6 +333,7 @@
 | [Semantic Programming Language](./UDLs/Semantic-Programming-Language.xml) | [Tarek Wasfy](https://www.semantic-programming-language.com/) | Syntax highlighting for Semantic Programming Language (.se and .sp) |
 | [ShadeLab](./UDLs/ShadeLab_by-redcool007.xml) | [redcool007](mailto:redcool007@foxmail.com) | ShadeLab |
 | [Siebel eScript](./UDLs/Siebel_eScript_byGiuseppeGarofalo.xml) | [Giuseppe Garofalo](mailto:giupino.garofalo@gmail.com) | Siebel eScript |
+| [Siemens AWL](./UDLs/Siemens-AWL-STL_byLudborg.xml) | [ludborg](https://github.com/ludborg) | Siemens AWL / STL (STEP 7 and TIA Portal statement list, German mnemonics), light theme |
 | [Siemens SCL (definition and autocompletion)](./UDLs/Siemens-SCL_byTizianoSartini.xml) | [Tiziano Sartini](mailto:tiziano.sartini@gmail.com) | Siemens SCL (definition and autocompletion) |
 | [Sieve Dark](./UDLs/Sieve_ThemeDarkModeDefault.byCBarina.udl.xml) | [Charlene Barina](https://github.com/cbarina) | Sieve |
 | [Sieve Light](./UDLs/Sieve_ThemeDefault.byCBarina.udl.xml) | [Charlene Barina](https://github.com/cbarina) | Sieve |
@@ -713,6 +714,7 @@
 | [Semantic Programming Language](./autoCompletion/Semantic%20Programming%20Language.xml) | generate_ac.py | Syntax highlighting for Semantic Programming Language (.se and .sp) |
 | [ShadeLab](./autoCompletion/ShaderLab.xml) | generate_ac.py | ShadeLab |
 | [Siebel eScript](./autoCompletion/Siebel.xml) | generate_ac.py | Siebel eScript |
+| [Siemens AWL](./autoCompletion/Siemens%20AWL.xml) | generate_ac.py | Siemens AWL / STL (STEP 7 and TIA Portal statement list, German mnemonics), light theme |
 | [Siemens SCL (definition and autocompletion)](./autoCompletion/SCL.xml) | generate_ac.py | Siemens SCL (definition and autocompletion) |
 | [Sieve Dark](./autoCompletion/Sieve%20Dark.xml) | generate_ac.py | Sieve |
 | [Sieve Light](./autoCompletion/Sieve%20Light.xml) | generate_ac.py | Sieve |

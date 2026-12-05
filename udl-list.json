@@ -3337,7 +3337,9 @@
       "description": "Siemens AWL / STL (STEP 7 and TIA Portal statement list, German mnemonics), light theme",
       "author": "ludborg",
       "homepage": "https://github.com/ludborg",
-      "sample": "Siemens-AWL-STL_byLudborg.awl"
+      "sample": "Siemens-AWL-STL_byLudborg.awl",
+      "autoCompletion": "Siemens AWL",
+      "autoCompletionAuthor": "generate_ac.py"
     },
     {
       "id-name": "Siemens-SCL_byTizianoSartini",
