@@ -3330,6 +3330,16 @@
       "autoCompletionAuthor": "generate_ac.py"
     },
     {
+      "id-name": "Siemens-AWL-STL_byLudborg",
+      "display-name": "Siemens AWL",
+      "version": "1.0.0",
+      "repository": "",
+      "description": "Siemens AWL / STL (STEP 7 and TIA Portal statement list, German mnemonics), light theme",
+      "author": "ludborg",
+      "homepage": "https://github.com/ludborg",
+      "sample": "Siemens-AWL-STL_byLudborg.awl"
+    },
+    {
       "id-name": "Siemens-SCL_byTizianoSartini",
       "display-name": "Siemens SCL (definition and autocompletion)",
       "version": "Sat, 16 Mar 2013 12:05:43 GMT",

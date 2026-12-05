@@ -1,0 +1,98 @@
+FUNCTION_BLOCK "MotorControl"
+TITLE = Simple motor start/stop with feedback monitoring
+//Sample file for the "Siemens AWL" UDL (STEP 7 STL source, German mnemonics)
+AUTHOR : Sample
+FAMILY : MOTOR
+VERSION : 0.1
+
+   VAR_INPUT
+      Enable : BOOL := FALSE;      // 1 = motor enabled
+      StartCmd : BOOL := FALSE;    // start request
+      StopCmd : BOOL := FALSE;     // stop request
+      Feedback : BOOL := FALSE;    // contactor feedback
+      FbTime : S5TIME := S5T#2S;   // max time for feedback
+      ErrBase : INT := 1000;       // base error number
+   END_VAR
+
+   VAR_OUTPUT
+      MotorOn : BOOL;              // contactor command
+      ErrorNo : INT;               // active error number
+   END_VAR
+
+   VAR
+      Running : BOOL := FALSE;
+      Status : WORD := W#16#0;
+      Counter : DINT := L#0;
+   END_VAR
+
+   VAR_TEMP
+      tErr : BOOL;
+      tDbNo : INT;
+   END_VAR
+
+BEGIN
+
+NETWORK
+TITLE = Start / stop latch
+
+      U(    
+      O     #StartCmd
+      O     #Running
+      )     
+      U     #Enable
+      UN    #StopCmd
+      UN    #tErr
+      =     #Running
+      =     #MotorOn
+
+NETWORK
+TITLE = Feedback monitoring
+
+      U     #MotorOn
+      UN    #Feedback
+      L     #FbTime
+      SE    T      10
+      U     T      10
+      =     #tErr
+      SPBN  ok
+
+      L     #ErrBase
+      L     1
+      +I    
+      T     #ErrorNo
+      SPA   end
+
+ok:   L     0
+      T     #ErrorNo
+
+end:  NOP   0
+
+NETWORK
+TITLE = Start counter and status word (indirect addressing)
+
+      U     #MotorOn
+      FP    M     10.0
+      SPBN  nc
+      L     #Counter
+      L     L#1
+      +D    
+      T     #Counter
+nc:   L     #Status
+      UW    W#16#00FF
+      T     #Status
+
+      L     P##Status
+      LAR1  
+      L     DIW [AR1,P#0.0]
+      L     0
+      ==I   
+      BEB   
+
+      AUF   DB    20
+      L     DBW    0
+      T     MW    12
+      CALL  "LogEvent" (
+           Text := 'Motor $'started$'',
+           Code := DW#16#1234);
+
+END_FUNCTION_BLOCK
