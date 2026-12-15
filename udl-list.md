@@ -365,6 +365,8 @@
 | [Substation Alpha format](./UDLs/SubStation_Alpha_byAndrewMiller.xml) | [Andrew Miller](mailto:A.J.Miller@bcs.org.uk) | Substation Alpha format |
 | [SubStation Alpha Subtitles (ASS)](./UDLs/Substation_alpha_subtitles_byJackyHE.xml) | [Jacky HE](mailto:ihkk.nb@gmail.com) | Substation Alpha format |
 | [Susan](./UDLs/Susan_byMahderGebremedhin.xml) | [Mahder Gebremedhin](mailto:mahge930@student.se) | Susan |
+| [Svelte](./UDLs/Svelte_byRazluhk.xml) | [Razluhk](https://github.com/Razluhk/svelteplugin) |  <details> <summary> Svelte 5 components (.svelte): runes, block syntax with folding, special tags and directives. </summary>  Colors for dark mode; with the light variant installed too, Notepad++ picks the matching one. </details> |
+| [Svelte Light](./UDLs/Svelte-Light_byRazluhk.xml) | [Razluhk](https://github.com/Razluhk/svelteplugin) |  <details> <summary> Svelte 5 components (.svelte): runes, block syntax with folding, special tags and directives. </summary>  Colors for light mode. </details> |
 | [SysML v2](./UDLs/sysmlv2_omg_byaklira.xml) | aklira | OMG SysML v2 |
 | [System Verilog 1](./UDLs/SystemVerilog1_byKapilPatel.xml) | [Kapil Patel](mailto:kapilpatel@yahoo.com) | System Verilog 1 |
 | [SystemRDL 2.0](./UDLs/SystemRDL2_byKeithBrady.xml) | Keith Brady <@krcb197> | SystemRDL 2.0 |
@@ -742,6 +744,8 @@
 | [Substation Alpha format](./autoCompletion/SSA.xml) | generate_ac.py | Substation Alpha format |
 | [SubStation Alpha Subtitles (ASS)](./autoCompletion/SubStation%20Alpha%20Subtitles%20%28ASS%29.xml) | generate_ac.py | Substation Alpha format |
 | [Susan](./autoCompletion/Susan.xml) | generate_ac.py | Susan |
+| [Svelte](./autoCompletion/Svelte.xml) | [Razluhk](https://github.com/Razluhk/svelteplugin) | Svelte 5 components (.svelte): runes, block syntax with folding, special tags and directives. Colors for dark mode; with the light variant installed too, Notepad++ picks the matching one. |
+| [Svelte Light](./autoCompletion/Svelte%20Light.xml) | [Razluhk](https://github.com/Razluhk/svelteplugin) | Svelte 5 components (.svelte): runes, block syntax with folding, special tags and directives. Colors for light mode. |
 | [SysML v2](./autoCompletion/SysML%20v2.xml) | generate_ac.py | OMG SysML v2 |
 | [System Verilog 1](./autoCompletion/SystemVerilog.xml) | generate_ac.py | System Verilog 1 |
 | [SystemRDL 2.0](./autoCompletion/SystemRDL%202.0.xml) | generate_ac.py | SystemRDL 2.0 |
