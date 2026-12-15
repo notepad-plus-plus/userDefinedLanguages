@@ -3649,6 +3649,28 @@
       "autoCompletionAuthor": "generate_ac.py"
     },
     {
+      "id-name": "Svelte_byRazluhk",
+      "display-name": "Svelte",
+      "version": "v0.3.0",
+      "sample": "Svelte_byRazluhk.svelte",
+      "repository": "",
+      "description": "Svelte 5 components (.svelte): runes, block syntax with folding, special tags and directives. Colors for dark mode; with the light variant installed too, Notepad++ picks the matching one.",
+      "author": "Razluhk",
+      "homepage": "https://github.com/Razluhk/svelteplugin",
+      "autoCompletion": "Svelte"
+    },
+    {
+      "id-name": "Svelte-Light_byRazluhk",
+      "display-name": "Svelte Light",
+      "version": "v0.3.0",
+      "sample": "Svelte-Light_byRazluhk.svelte",
+      "repository": "",
+      "description": "Svelte 5 components (.svelte): runes, block syntax with folding, special tags and directives. Colors for light mode.",
+      "author": "Razluhk",
+      "homepage": "https://github.com/Razluhk/svelteplugin",
+      "autoCompletion": "Svelte Light"
+    },
+    {
       "id-name": "sysmlv2_omg_byaklira",
       "display-name": "SysML v2",
       "version": "Fri, 04 Sep 2026 08:26:00 GMT",
