@@ -44,8 +44,9 @@ def json_to_unitTest_launcher():
 
         if 'functionList' in udl:
             fl = udl['functionList']
-            if not fl: next     # do nothing if it's non-true
-
+            if not fl: 
+                # do nothing if it's non-true
+                continue
 
             print("+ found functionList for %s" % udl['id-name'])
             #print(json.dumps({"UDL+FL Info": udl}, sort_keys=True, indent=2, separators=(',',':')))
