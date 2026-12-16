@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- ==========================================================================\
+|
+|   Function List for Svelte components (.svelte), for the UDLs "Svelte" and
+|   "Svelte Light". Lists, in the order they appear:
+|
+|     - functions in <script>: function name(), async and generator functions,
+|       and arrow functions bound to a name (const name = (...) => ...)
+|     - snippets in the markup: {#snippet name(...)}
+|
+|   Comments (HTML, block and line) are skipped. How to write a parser:
+|       https://npp-user-manual.org/docs/function-list/
+|
+\=========================================================================== -->
+<NotepadPlus>
+	<functionList>
+		<parser
+			displayName="Svelte"
+			id         ="svelte_byrazluhk"
+			commentExpr="(?s:&lt;!--.*?--&gt;)|(?s:/\*.*?\*/)|(?m-s:(?&lt;![:'&quot;\w])//.*?$)"
+		>
+			<function
+				mainExpr="(?m)(?:^\h*(?:export\h+)?(?:async\h+)?function\h*\*?\h*\K[A-Za-z_$][\w$]*(?=\h*\()|^\h*(?:export\h+)?(?:const|let|var)\h+\K[A-Za-z_$][\w$]*(?=\h*=\h*(?:async\h*)?(?:\([^()]*\)|[A-Za-z_$][\w$]*)\h*=&gt;)|\{#snippet\h+\K[A-Za-z_$][\w$]*)"
+			>
+				<functionName>
+					<nameExpr expr="[A-Za-z_$][\w$]*" />
+				</functionName>
+			</function>
+		</parser>
+	</functionList>
+</NotepadPlus>
