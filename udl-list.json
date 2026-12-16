@@ -3651,7 +3651,8 @@
     {
       "id-name": "Svelte_byRazluhk",
       "display-name": "Svelte",
-      "version": "v0.3.0",
+      "version": "v0.3.1",
+      "functionList": "Svelte_byRazluhk",
       "sample": "Svelte_byRazluhk.svelte",
       "repository": "",
       "description": "Svelte 5 components (.svelte): runes, block syntax with folding, special tags and directives. Colors for dark mode; with the light variant installed too, Notepad++ picks the matching one.",
@@ -3662,7 +3663,8 @@
     {
       "id-name": "Svelte-Light_byRazluhk",
       "display-name": "Svelte Light",
-      "version": "v0.3.0",
+      "version": "v0.3.1",
+      "functionList": "Svelte_byRazluhk",
       "sample": "Svelte-Light_byRazluhk.svelte",
       "repository": "",
       "description": "Svelte 5 components (.svelte): runes, block syntax with folding, special tags and directives. Colors for light mode.",
